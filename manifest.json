@@ -1,0 +1,16 @@
+{
+ "name": "Perquackey online",
+ "short_name": "Perquackey",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f7c52d",
+ "theme_color": "#f7c52d",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

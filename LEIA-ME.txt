@@ -1,0 +1,24 @@
+PERQUACKEY ONLINE - COMO COLOCAR NO AR
+
+A) FIREBASE (console.firebase.google.com)
+1. Crie um projeto. Pode recusar o Google Analytics.
+2. Authentication > Comecar > Metodo de login > ative "Anonimo".
+3. Realtime Database (nao e o Firestore) > Criar banco > modo bloqueado.
+4. Na aba Regras do banco, apague tudo, cole o conteudo de
+   regras-do-banco.json e toque em Publicar.
+5. Configuracoes do projeto > Seus apps > icone </> (Web) > registre.
+   Copie o bloco firebaseConfig. Faca isto DEPOIS do passo 3, para vir
+   com o databaseURL.
+
+B) CONFIG
+6. Ja esta preenchido com o projeto perquackey. Nada a fazer.
+
+C) SITE (GitHub Pages)
+7. Crie um repositorio publico e envie todos os arquivos soltos, sem pasta.
+8. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+9. Espere alguns minutos e abra o endereco que aparecer.
+
+Nunca publique um arquivo de "conta de servico" (service account).
+
+Licencas: Firebase SDK (Apache 2.0); lista de palavras derivada de
+an-array-of-english-words (MIT), com apoio do dictionary-en (MIT e BSD).
