@@ -5,7 +5,7 @@
 <meta property="og:title" content="Vem jogar Perquackey!"><meta property="og:description" content="Entre na sala, escreva seu nome e forme palavras em inglês com os dados.">
 <meta name="theme-color" content="#f7c52d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="estilo.css"></head><body>
+<link rel="stylesheet" href="estilo.css?v=2"></head><body>
 <header id="topo"><b id="titulo">Perquackey</b><span id="rodada"></span><span id="relogio" role="timer" hidden></span></header>
 <div id="mesa" hidden><div id="cena"></div></div>
 <main>
@@ -13,16 +13,18 @@
 <section id="t-criar" hidden><h1>Criar uma sala</h1>
  <form id="f-criar" class="cartao"><label>Seu nome<input id="c-nome" maxlength="16" autocomplete="nickname" required></label>
  <div class="tres"><label>Rodadas<select id="c-rod"></select></label><label>Tempo<select id="c-tempo"></select></label><label>Jogadores<select id="c-max"></select></label></div>
- <button class="vai">Criar sala</button></form><p class="nota">Já tem um convite? Abra o link que você recebeu.</p></section>
-<section id="t-entrar" hidden><h1>Você foi convidado!</h1>
+ <button class="vai">Criar sala</button></form><button class="sec" id="ir-cod">Entrar em uma sala já criada</button></section>
+<section id="t-codigo" hidden><h1>Entrar em uma sala</h1>
+ <form id="f-cod" class="cartao"><label>Código de 6 números<input id="cod" inputmode="numeric" autocomplete="off" placeholder="000000" maxlength="9" required></label><button class="vai">Continuar</button></form><button class="sec" id="volta-cod">Voltar</button></section>
+<section id="t-entrar" hidden><h1>Entrar na sala</h1>
  <form id="f-entrar" class="cartao"><p id="e-info"></p><label>Seu nome<input id="e-nome" maxlength="16" autocomplete="nickname" required></label><button class="vai">Entrar na sala</button></form></section>
 <section id="t-espera" hidden><h1>Chame a turma</h1>
- <div class="cartao"><label>Link da sala<input id="link" readonly></label><button class="vai" id="copiar">Copiar link</button>
+ <div class="cartao"><div id="senha"><span>Código da sala</span><strong id="num"></strong></div><label>Link da sala<input id="link" readonly></label><button class="vai" id="copiar">Copiar link</button>
  <div class="tres"><a class="sec" id="zap" target="_blank" rel="noopener">WhatsApp</a><a class="sec" id="mail">E-mail</a><button class="sec" id="mais">Mais opções</button></div></div>
  <div class="cartao"><h2 id="q-t"></h2><ul id="quem"></ul></div><div id="ac-espera"></div></section>
 <section id="t-jogo" hidden><form id="f-pal"><ol id="lista"></ol><div id="linha"><input id="pal" aria-label="Escreva uma palavra" lang="en" placeholder="Escreva e aperte Enter" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="14"><button id="ok" aria-label="Anotar palavra">Enter</button></div><p id="dica" role="status"></p></form></section>
-<section id="t-result" hidden><h1 id="r-t"></h1><div id="ac-result"></div><div class="cartao"><h2>Pontos por rodada</h2><div class="rola"><table id="tab"></table></div></div><div id="revisao"></div></section>
+<section id="t-result" hidden><h1 id="r-t"></h1><div id="ac-result"></div><div id="minhas"></div><div class="cartao"><h2>Pontos por rodada</h2><div class="rola"><table id="tab"></table></div></div><div id="revisao"></div></section>
 </main>
 <div id="aviso" role="alert" hidden></div>
 <script src="firebase-app-compat.js"></script><script src="firebase-auth-compat.js"></script><script src="firebase-database-compat.js"></script>
-<script src="config.js"></script><script src="regras.js"></script><script src="jogo.js"></script></body></html>
+<script src="config.js"></script><script src="regras.js?v=2"></script><script src="jogo.js?v=2"></script></body></html>
